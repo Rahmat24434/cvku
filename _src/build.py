@@ -147,7 +147,7 @@ def layout(p, body, v):
 <footer class="site-footer"><div class="wrap">
 <div><a class="brand" href="{B}">{BRAND}{NAME}</a><p class="foot-note">Pembuat CV ATS dan surat lamaran kerja gratis. Semua berjalan di browser, tanpa daftar akun, dan isinya tidak dikirim ke server mana pun.</p></div>
 <div><h2>Buat</h2><ul><li><a href="{B}buat-cv/">Buat CV</a></li><li><a href="{B}surat-lamaran/">Surat lamaran kerja</a></li><li><a href="{B}panduan/contoh-email-lamaran-kerja/">Email lamaran kerja</a></li><li><a href="{B}panduan/">Semua panduan</a></li></ul></div>
-<div><h2>Lainnya</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan pas foto</a></li><li><a href="{SIAPCPNS}" target="_blank" rel="noopener">SiapCPNS: latihan CPNS</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang dan privasi</a></li></ul></div>
+<div><h2>Lainnya</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan pas foto</a></li><li><a href="{SIAPCPNS}" target="_blank" rel="noopener">SiapCPNS: latihan CPNS</a></li><li><a href="https://rahmat24434.github.io/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang dan privasi</a></li></ul></div>
 </div></footer>
 {scripts}
 </body>
