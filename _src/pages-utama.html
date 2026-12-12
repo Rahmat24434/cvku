@@ -1,0 +1,142 @@
+<!--page {"path": "", "title": "CVku: Buat CV ATS dan Surat Lamaran Kerja Gratis, Langsung PDF", "desc": "Buat CV ramah ATS dan surat lamaran kerja langsung di browser, gratis tanpa daftar. Tiga template, judul bahasa Indonesia atau Inggris, unduh PDF teks asli. Data tetap di perangkatmu.", "js": ["metrics.js", "engine.js", "contoh.js", "core.js", "beranda.js"],
+"faq": [
+["Apakah CVku benar-benar gratis?", "Ya. Semua fitur bisa dipakai tanpa biaya dan tanpa membuat akun. CVku dibiayai dari dukungan sukarela lewat Saweria."],
+["Di mana data CV saya disimpan?", "Hanya di browser perangkatmu (localStorage). CVku tidak punya server penyimpanan, jadi isian tidak dikirim ke mana pun. Kalau memakai komputer umum seperti di warnet atau rental, hapus isinya lewat menu Lainnya setelah selesai."],
+["Apa itu CV ATS?", "CV yang mudah dibaca sistem pelacak pelamar (applicant tracking system), perangkat lunak yang dipakai banyak perusahaan untuk mengelola dan menyaring lamaran. Cirinya satu kolom, judul bagian yang umum, dan teks asli, bukan gambar. <a href=\"{{B}}panduan/cara-membuat-cv-ats/\">Baca panduannya</a>."],
+["Bisakah CV dibuat dalam bahasa Inggris?", "Bisa. Pilih English pada pilihan Judul bagian. Judul seperti Pengalaman Kerja berubah menjadi Work Experience dan nama bulan ikut berbahasa Inggris. Isi CV tetap mengikuti apa yang kamu ketik."],
+["Bisakah dipakai di HP?", "Bisa. Di HP, pakai tombol Isi data dan Pratinjau untuk berpindah tampilan. PDF tersimpan di folder unduhan HP."],
+["Apakah CV wajib memakai foto?", "Tidak. Banyak lowongan tidak meminta foto, dan template ATS memang dibuat tanpa foto. Bila lowongan meminta CV berfoto, pakai template Klasik."]
+]}-->
+<section class="hero"><div class="wrap">
+<div>
+<h1>Buat CV ATS dan surat lamaran kerja, langsung jadi PDF</h1>
+<p class="lede">Isi datamu sekali, pilih template, lalu unduh CV dan surat lamaran yang rapi untuk portal lowongan, email, atau dicetak. Gratis, tanpa daftar akun.</p>
+<div class="cta"><a class="btn btn-primary" href="{{B}}buat-cv/">Buat CV sekarang</a><a class="btn btn-ghost" href="{{B}}surat-lamaran/">Buat surat lamaran</a></div>
+<p class="hero-note">Semua isian diproses dan disimpan di perangkatmu sendiri. Tidak ada data yang dikirim ke server.</p>
+</div>
+<div class="amplop"><div class="sheet" data-render-cv="pengalaman:modern:#0F6466" data-label="Contoh CV template Modern"></div>{{AMPLOP}}</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="band-head"><h2>Satu isi, tiga template</h2><p>Ganti template kapan saja tanpa mengetik ulang. Ketiganya satu kolom dengan teks asli, jadi mudah dibaca sistem rekrutmen maupun HRD.</p></div>
+<div class="trio">
+<figure><div class="sheet" data-render-cv="fresh:ats" data-label="Contoh CV template ATS"></div><figcaption><b>ATS</b><span>Paling polos. Pilihan aman untuk Jobstreet, LinkedIn, dan situs karier perusahaan.</span></figcaption></figure>
+<figure><div class="sheet" data-render-cv="fresh:modern:#4338A8" data-label="Contoh CV template Modern"></div><figcaption><b>Modern</b><span>Warna aksen dan huruf Plus Jakarta Sans, tetap satu kolom.</span></figcaption></figure>
+<figure><div class="sheet" data-render-cv="fresh:klasik:#7A1F2B" data-label="Contoh CV template Klasik dengan foto"></div><figcaption><b>Klasik + foto</b><span>Huruf berkait dan foto 3×4 untuk lowongan yang meminta CV berfoto.</span></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="band-head"><h2>Cara kerjanya</h2></div>
+<ol class="steps">
+<li><h3>Isi data</h3><p>Ketik data diri, pendidikan, pengalaman, dan keahlian. Isian tersimpan otomatis, jadi aman bila halaman tertutup.</p></li>
+<li><h3>Pilih template</h3><p>Hasilnya langsung terlihat di pratinjau. Judul bagian bisa berbahasa Indonesia atau Inggris.</p></li>
+<li><h3>Unduh PDF</h3><p>PDF berisi teks asli, bukan gambar, sehingga bisa dicari dan dibaca sistem rekrutmen. Ukurannya kecil, umumnya di bawah 150 KB.</p></li>
+</ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="band-head"><h2>Panduan melamar kerja</h2><p>Cara menyusun CV, contoh surat lamaran, dan menyiapkan berkas lamaran online.</p></div>
+{{GUIDES}}
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="dukung"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M1.5 4h31v19.5a1.5 1.5 0 0 1-1.5 1.5H3a1.5 1.5 0 0 1-1.5-1.5z" fill="var(--kraft)"/><path d="M1.5 4.4L17 13.5l15.5-9.1" fill="none" stroke="var(--kraft-deep)" stroke-width="1.4" stroke-linejoin="round"/></svg>
+<p><b>CVku gratis untuk semua pencari kerja.</b>Kalau CVku membantumu, dukung biaya pengembangannya lewat Saweria.</p>
+<a class="btn btn-primary" href="{{SAWERIA}}" target="_blank" rel="noopener">Dukung lewat Saweria</a></div>
+<div class="saudara" style="margin-top:16px">
+<a href="{{ALATKU}}" target="_blank" rel="noopener"><b>Alatku</b><span>Kompres PDF, gabung PDF, dan buat pas foto untuk berkas lamaran.</span></a>
+<a href="{{SIAPCPNS}}" target="_blank" rel="noopener"><b>SiapCPNS</b><span>Simulasi CAT dan latihan soal SKD untuk persiapan CPNS.</span></a>
+</div>
+</div></section>
+
+<!--page {"path": "buat-cv/", "nav": "buat-cv", "title": "Buat CV Online Gratis, Ramah ATS, Langsung PDF | CVku", "desc": "Buat CV online gratis tanpa daftar. Isi data, pilih template ATS, Modern, atau Klasik dengan foto, lalu unduh PDF teks asli yang mudah dibaca sistem rekrutmen.", "app": "CVku: Pembuat CV", "crumbs": [["Buat CV", "buat-cv/"]], "js": ["metrics.js", "engine.js", "contoh.js", "core.js", "editor-cv.js"],
+"faq": [
+["Berapa halaman CV yang ideal?", "Untuk fresh graduate, satu halaman biasanya cukup. Bila pengalaman kerjamu sudah banyak, dua halaman masih wajar. Jumlah halaman terlihat di atas pratinjau."],
+["Kenapa PDF dari CVku disebut ramah ATS?", "Isinya teks asli dengan urutan baca yang wajar, satu kolom, dan judul bagian yang umum. Kamu bisa membuktikannya: buka PDF-nya, salin semua teks, lalu tempel ke aplikasi catatan. Urutannya akan sama dengan yang terlihat."],
+["Bagaimana memindahkan CV ke HP atau laptop lain?", "Buka menu Lainnya, pilih Cadangkan isi CV untuk mengunduh file .json. Di perangkat lain, buka CVku lalu pilih Pulihkan dari cadangan."],
+["Bisakah mengatur urutan bagian?", "Bisa. Pakai tombol panah di judul setiap bagian. Fresh graduate biasanya menaruh Pendidikan di atas Pengalaman kerja. Tombol mata menyembunyikan bagian dari CV tanpa menghapus isinya."],
+["File CV terlalu besar untuk portal lowongan?", "PDF dari CVku umumnya di bawah 150 KB. Bila ukurannya membengkak setelah digabung dengan hasil scan ijazah, kecilkan dengan <a href=\"https://rahmat24434.github.io/alatku/kompres-pdf.html\" target=\"_blank\" rel=\"noopener\">kompres PDF di Alatku</a>."]
+]}-->
+{{CRUMBS}}
+<div class="wrap app-wrap">
+<div class="app-head"><h1>Buat CV ATS gratis</h1><p>Isi data, lihat hasilnya di pratinjau, lalu unduh PDF. Isian tersimpan otomatis di perangkat ini dan tidak dikirim ke mana pun.</p></div>
+<div id="app-cv"><noscript><p class="note">Pembuat CV membutuhkan JavaScript. Aktifkan JavaScript di browser lalu muat ulang halaman ini.</p></noscript></div>
+</div>
+<section class="band"><div class="wrap">
+<div class="band-head"><h2>Sebelum mengunduh</h2></div>
+<div class="prose">
+<ul class="checklist">
+<li>Samakan posisi di bagian atas CV dengan judul di iklan lowongan.</li>
+<li>Awali setiap poin pengalaman dengan kata kerja, misalnya menyusun, mengelola, atau menangani, lalu sebutkan hasilnya.</li>
+<li>Tulis keahlian dengan istilah yang sama seperti di iklan, misalnya "Microsoft Excel", bukan "aplikasi kantor".</li>
+<li>Baca ulang nama, email, dan nomor HP. Satu salah ketik bisa membuat HRD tidak bisa menghubungimu.</li>
+</ul>
+<p>Panduan lengkap: <a href="{{B}}panduan/cara-membuat-cv-ats/">cara membuat CV ATS</a> dan <a href="{{B}}panduan/contoh-cv-fresh-graduate/">contoh CV fresh graduate</a>.</p>
+</div>
+<h2 style="margin-top:40px">Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<!--page {"path": "surat-lamaran/", "nav": "surat", "title": "Buat Surat Lamaran Kerja Online Gratis, Langsung PDF | CVku", "desc": "Buat surat lamaran kerja yang rapi dalam bahasa Indonesia atau Inggris. Kalimat tersusun otomatis dan bisa diubah, ada versi email, lalu unduh PDF. Gratis tanpa daftar.", "app": "CVku: Pembuat Surat Lamaran", "crumbs": [["Surat lamaran", "surat-lamaran/"]], "js": ["metrics.js", "engine.js", "contoh.js", "core.js", "editor-surat.js"],
+"faq": [
+["Apa bedanya surat lamaran dan CV?", "Surat lamaran menjelaskan posisi yang kamu lamar dan alasan kamu cocok, dalam bentuk surat resmi. CV merangkum data diri, pendidikan, pengalaman, dan keahlian. Banyak lowongan meminta keduanya."],
+["Haruskah surat lamaran ditandatangani?", "Untuk surat yang dicetak, tanda tangani dengan pena. Untuk lamaran online, kamu bisa menambahkan gambar tanda tangan atau cukup menulis nama lengkap. Ikuti ketentuan di iklan lowongan bila ada."],
+["Bolehkah satu surat dipakai untuk banyak perusahaan?", "Boleh sebagai kerangka, tetapi ganti nama perusahaan, posisi, dan kalimat keunggulan untuk setiap lamaran. Surat yang menyebut perusahaan dan posisi dengan tepat terlihat lebih sungguh-sungguh."],
+["Bagaimana kalau melamar lewat email?", "Lihat bagian Melamar lewat email di bawah pratinjau. Subjek dan isi email disusun dari data yang sama dan bisa langsung disalin atau dibuka di aplikasi email."]
+]}-->
+{{CRUMBS}}
+<div class="wrap app-wrap">
+<div class="app-head"><h1>Buat surat lamaran kerja</h1><p>Isi lowongan dan datamu. Kalimat surat tersusun otomatis dan tetap bisa kamu ubah. Data diri bisa diambil dari CV yang sudah kamu buat di CVku.</p></div>
+<div id="app-surat"><noscript><p class="note">Pembuat surat lamaran membutuhkan JavaScript. Aktifkan JavaScript di browser lalu muat ulang halaman ini.</p></noscript></div>
+</div>
+<section class="band"><div class="wrap">
+<div class="prose"><p>Butuh contoh lengkap? Lihat <a href="{{B}}panduan/contoh-surat-lamaran-kerja/">contoh surat lamaran kerja</a> dan <a href="{{B}}panduan/contoh-email-lamaran-kerja/">contoh email lamaran kerja</a>.</p></div>
+<h2 style="margin-top:32px">Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<!--page {"path": "panduan/", "nav": "panduan", "title": "Panduan CV dan Lamaran Kerja | CVku", "desc": "Kumpulan panduan melamar kerja: cara membuat CV ATS, contoh CV fresh graduate, contoh surat lamaran, contoh email lamaran, dan menyiapkan berkas lamaran online.", "crumbs": [["Panduan", "panduan/"]], "js": ["core.js"]}-->
+{{CRUMBS}}
+<section class="band" style="padding-top:20px"><div class="wrap">
+<div class="band-head"><h1>Panduan CV dan lamaran kerja</h1><p>Ditulis untuk pencari kerja di Indonesia, dari menyusun CV sampai mengirim lamaran lewat email.</p></div>
+{{GUIDES}}
+</div></section>
+
+<!--page {"path": "tentang/", "title": "Tentang CVku dan Kebijakan Privasi", "desc": "CVku adalah pembuat CV dan surat lamaran kerja gratis yang berjalan di browser. Data tersimpan di perangkatmu sendiri, tanpa akun dan tanpa server.", "crumbs": [["Tentang", "tentang/"]], "js": ["core.js"]}-->
+{{CRUMBS}}
+<article class="article"><div class="wrap">
+<header><h1>Tentang CVku</h1><p>Pembuat CV ATS dan surat lamaran kerja gratis, untuk siapa saja yang sedang mencari kerja.</p></header>
+<div class="prose">
+<p>CVku membantu menyusun CV dan surat lamaran yang rapi tanpa perlu aplikasi desain, tanpa membuat akun, dan tanpa biaya. CVku dibuat oleh pengembang yang sama dengan <a href="{{ALATKU}}" target="_blank" rel="noopener">Alatku</a> dan <a href="{{SIAPCPNS}}" target="_blank" rel="noopener">SiapCPNS</a>.</p>
+<h2>Privasi</h2>
+<ul>
+<li>Semua isian CV dan surat lamaran disimpan di browser perangkatmu (localStorage). CVku tidak memiliki server penyimpanan atau database.</li>
+<li>PDF dibuat langsung di perangkatmu. Isi CV, foto, dan tanda tangan tidak diunggah ke mana pun.</li>
+<li>CVku tidak memasang alat pelacak, analitik, atau iklan.</li>
+<li>Data tetap ada sampai kamu menghapusnya lewat menu Lainnya atau menghapus data situs di pengaturan browser. Di komputer umum, hapus isinya setelah selesai.</li>
+</ul>
+<h2>Teknologi dan lisensi</h2>
+<ul>
+<li>Huruf <b>Carlito</b> (SIL Open Font License), <b>Caladea</b> (Apache License 2.0), dan <b>Plus Jakarta Sans</b> karya Tokotype (SIL Open Font License) disertakan dalam PDF dan halaman ini.</li>
+<li>Mesin tata letak dan pembuat PDF ditulis khusus untuk CVku, sehingga situs tetap ringan dan bisa dipakai tanpa koneksi setelah kunjungan pertama.</li>
+<li>Kode sumber terbuka di <a href="https://github.com/Rahmat24434/cvku" target="_blank" rel="noopener">GitHub</a>.</li>
+</ul>
+<h2>Catatan</h2>
+<p>Nama, perusahaan, kampus, dan nomor pada contoh CV dan surat di situs ini adalah fiktif. Isi panduan bersifat umum. Selalu utamakan ketentuan yang tertulis di iklan lowongan atau dari perusahaan yang kamu lamar.</p>
+<h2>Masukan</h2>
+<p>Menemukan masalah atau punya usulan? Sampaikan lewat <a href="https://github.com/Rahmat24434/cvku/issues" target="_blank" rel="noopener">halaman Issues di GitHub</a>. Kalau CVku membantu, kamu bisa <a href="{{SAWERIA}}" target="_blank" rel="noopener">mendukung lewat Saweria</a>.</p>
+</div>
+</div></article>
+
+<!--page {"path": "404.html", "file": "404.html", "title": "Halaman tidak ditemukan | CVku", "desc": "Halaman yang kamu cari tidak ada di CVku.", "noindex": true, "js": ["core.js"]}-->
+<section class="notfound"><div class="wrap">
+<h1>Halaman tidak ditemukan</h1>
+<p>Alamat yang kamu buka tidak ada di CVku.</p>
+<div class="cta" style="justify-content:center"><a class="btn btn-primary" href="{{B}}buat-cv/">Buat CV</a><a class="btn btn-ghost" href="{{B}}">Ke beranda</a></div>
+</div></section>
