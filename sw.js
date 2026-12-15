@@ -1,5 +1,5 @@
 /* CVku service worker: bisa dipakai luring setelah kunjungan pertama. */
-var CACHE = "cvku-1643f8a0cd";
+var CACHE = "cvku-1643f8a0cds";
 var PRECACHE = ["./", "panduan/cara-membuat-cv-ats/", "panduan/contoh-cv-fresh-graduate/", "panduan/contoh-surat-lamaran-kerja/", "panduan/contoh-email-lamaran-kerja/", "panduan/berkas-lamaran-kerja-online/", "buat-cv/", "surat-lamaran/", "panduan/", "tentang/", "assets/css/style.css?v=fa6d9e26", "assets/js/metrics.js?v=f57c2a56", "assets/js/engine.js?v=1d844352", "assets/js/contoh.js?v=db509a62", "assets/js/core.js?v=4a5adc2b", "assets/js/editor-cv.js?v=f4209869", "assets/js/editor-surat.js?v=9b546dc2", "assets/js/beranda.js?v=9ac039d1", "assets/fonts/cv/caladea-400.woff2", "assets/fonts/cv/caladea-400i.woff2", "assets/fonts/cv/caladea-700.woff2", "assets/fonts/cv/carlito-400.woff2", "assets/fonts/cv/carlito-400i.woff2", "assets/fonts/cv/carlito-700.woff2", "assets/fonts/cv/pjs-400.woff2", "assets/fonts/cv/pjs-400i.woff2", "assets/fonts/cv/pjs-700.woff2", "assets/fonts/ui/pjs-500.woff2", "assets/fonts/ui/pjs-800.woff2", "assets/img/favicon.svg", "manifest.webmanifest"];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(PRECACHE); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) {
@@ -7,7 +7,7 @@ self.addEventListener('activate', function (e) {
 });
 self.addEventListener('fetch', function (e) {
   var req = e.request; if (req.method !== 'GET') return;
-  var url = new URL(req.url); if (url.origin !== self.location.origin) return;
+  var url = new URL(req.url); if (url.origin !== self.location.origin || url.pathname.indexOf(new URL(self.registration.scope).pathname) !== 0) return;
   if (req.mode === 'navigate' || /\.(json|xml)$/.test(url.pathname)) {
     e.respondWith(fetch(req).then(function (res) { if (res.ok) { var cp = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, cp); }); } return res; })
       .catch(function () { return caches.match(req, { ignoreSearch: true }).then(function (r) { return r || caches.match(new URL('./', self.registration.scope).href); }); }));
