@@ -163,6 +163,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--stamp);b
 .done-box{background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);border-radius:var(--r);padding:14px 16px;font-size:.92rem}
 .done-box p{margin:0 0 6px}
 .done-box p:last-child{margin:0}
+.drh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.drh-grid .fld.lebar{grid-column:1/-1}
+.drh-daftar{display:grid;gap:10px}
+.drh-daftar+.drh-daftar{border-top:1px dashed var(--line);padding-top:12px}
+.drh-sub{font-size:.95rem;margin:0;letter-spacing:0}
+.drh-privasi{margin:0 0 4px}
 .app-tabs{display:none;grid-column:1/-1}
 .mobile-bar{display:none;grid-column:1/-1}
 .email-out{display:grid;gap:10px}

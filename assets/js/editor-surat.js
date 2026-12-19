@@ -204,7 +204,12 @@
     root.setAttribute('data-tab', t);
     C.$$('[data-tab]', root).forEach(function (b) { if (b !== root) b.setAttribute('aria-pressed', String(b.dataset.tab === t)); });
     root.querySelector('[data-tab-toggle]').textContent = t === 'isi' ? 'Lihat pratinjau' : 'Kembali mengisi';
-    var tabs = root.querySelector('.app-tabs'); window.scrollTo({ top: (tabs || root).getBoundingClientRect().top + window.scrollY - 64 });
+    // Bilah tab menempel (sticky), jadi posisinya selalu posisi tempel. Gulir ke awal panel yang baru dibuka.
+    var tabs = root.querySelector('.app-tabs'), panel = root.querySelector(t === 'isi' ? '.app-form' : '.app-preview');
+    if (tabs && panel && getComputedStyle(tabs).display !== 'none') {
+      var y = panel.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(tabs).top) || 0) - tabs.offsetHeight - 8;
+      if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y) });
+    }
   }
   function apply(next, pesan) {
     undo = JSON.stringify(st);

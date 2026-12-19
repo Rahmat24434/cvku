@@ -19,7 +19,7 @@ BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustu
 SAWERIA = 'https://saweria.co/raditsalju'
 ALATKU = 'https://rahmat24434.github.io/alatku/'
 SIAPCPNS = 'https://rahmat24434.github.io/siapcpns/'
-JS = ['metrics.js', 'engine.js', 'contoh.js', 'core.js', 'editor-cv.js', 'editor-surat.js', 'beranda.js']
+JS = ['metrics.js', 'engine.js', 'contoh.js', 'core.js', 'editor-cv.js', 'editor-surat.js', 'beranda.js', 'drh.js']
 
 
 def tgl(iso):
@@ -37,7 +37,7 @@ BRAND = ('<svg class="brand-mark" viewBox="0 0 34 26" aria-hidden="true">'
          '<path d="M11 5.5h9M11 9h12M11 12.5h10" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round"/>'
          '<path d="M1.5 11h31v12.5a1.5 1.5 0 0 1-1.5 1.5H3a1.5 1.5 0 0 1-1.5-1.5z" fill="var(--kraft)"/>'
          '<path d="M1.5 11.4L17 19.5l15.5-8.1" fill="none" stroke="var(--kraft-deep)" stroke-width="1.3" stroke-linejoin="round"/></svg>')
-NAV = [('buat-cv', 'buat-cv/', 'Buat CV'), ('surat', 'surat-lamaran/', 'Surat lamaran'), ('panduan', 'panduan/', 'Panduan')]
+NAV = [('buat-cv', 'buat-cv/', 'Buat CV'), ('surat', 'surat-lamaran/', 'Surat lamaran'), ('drh', 'daftar-riwayat-hidup-pns/', 'DRH PNS'), ('panduan', 'panduan/', 'Panduan')]
 AMPLOP = '''<div class="env"><svg viewBox="0 0 400 220" role="img" aria-label="Amplop cokelat bertuliskan lamaran pekerjaan">
 <defs><linearGradient id="kr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CC9A6B"/><stop offset="1" stop-color="#B07C50"/></linearGradient></defs>
 <rect width="400" height="220" rx="6" fill="url(#kr)"/><rect y="0" width="400" height="9" fill="#9E6E46" opacity=".45"/>
@@ -146,7 +146,7 @@ def layout(p, body, v):
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><a class="brand" href="{B}">{BRAND}{NAME}</a><p class="foot-note">Pembuat CV ATS dan surat lamaran kerja gratis. Semua berjalan di browser, tanpa daftar akun, dan isinya tidak dikirim ke server mana pun.</p></div>
-<div><h2>Buat</h2><ul><li><a href="{B}buat-cv/">Buat CV</a></li><li><a href="{B}surat-lamaran/">Surat lamaran kerja</a></li><li><a href="{B}panduan/contoh-email-lamaran-kerja/">Email lamaran kerja</a></li><li><a href="{B}panduan/">Semua panduan</a></li></ul></div>
+<div><h2>Buat</h2><ul><li><a href="{B}buat-cv/">Buat CV</a></li><li><a href="{B}surat-lamaran/">Surat lamaran kerja</a></li><li><a href="{B}daftar-riwayat-hidup-pns/">Daftar riwayat hidup PNS</a></li><li><a href="{B}panduan/contoh-email-lamaran-kerja/">Email lamaran kerja</a></li><li><a href="{B}panduan/">Semua panduan</a></li></ul></div>
 <div><h2>Lainnya</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan pas foto</a></li><li><a href="{SIAPCPNS}" target="_blank" rel="noopener">SiapCPNS: latihan CPNS</a></li><li><a href="https://rahmat24434.github.io/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://rahmat24434.github.io/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://rahmat24434.github.io/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://rahmat24434.github.io/suratku/" target="_blank" rel="noopener">Suratku: surat resign dan pernyataan</a></li><li><a href="https://rahmat24434.github.io/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang dan privasi</a></li></ul></div>
 </div></footer>
 {scripts}
