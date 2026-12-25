@@ -5,8 +5,8 @@
   var meta = document.querySelector('meta[name="cvk-base"]');
   CVK.BASE = meta ? meta.content : './';
   CVK.SAWERIA = 'https://saweria.co/raditsalju';
-  CVK.ALATKU = 'https://rahmat24434.github.io/alatku/';
-  CVK.SIAPCPNS = 'https://rahmat24434.github.io/siapcpns/';
+  CVK.ALATKU = 'https://urusanku.id/alatku/';
+  CVK.SIAPCPNS = 'https://urusanku.id/siapcpns/';
 
   CVK.store = {
     get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -112,4 +112,4 @@
 })(window);
 
 // Statistik kunjungan anonim (GoatCounter, tanpa cookie, tanpa isian). Kodenya: /alatku/assets/stat.js
-;(function () { try { if (location.hostname === 'rahmat24434.github.io' && !window.__rStatMuat) { window.__rStatMuat = 1; var s = document.createElement('script'); s.src = '/alatku/assets/stat.js?v=1'; s.async = true; (document.head || document.documentElement).appendChild(s); } } catch (e) { /* abaikan */ } })();
+;(function () { try { if (location.hostname === 'urusanku.id' && !window.__rStatMuat) { window.__rStatMuat = 1; var s = document.createElement('script'); s.src = '/alatku/assets/stat.js?v=1'; s.async = true; (document.head || document.documentElement).appendChild(s); } } catch (e) { /* abaikan */ } })();

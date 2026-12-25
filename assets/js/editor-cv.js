@@ -157,7 +157,7 @@
       '<div><label class="btn btn-ghost btn-sm" for="foto-in">' + (f ? 'Ganti foto' : 'Pilih foto') + '</label><input id="foto-in" class="sr" type="file" accept="image/*" data-file="foto">' +
       (f ? ' <button type="button" class="btn btn-quiet btn-sm" data-act="foto-del">Hapus foto</button>' : '') +
       '<small class="hint" style="display:block;margin-top:6px">Foto hanya tampil di template Klasik dan otomatis dipotong ke rasio 3×4. ' +
-      'Perlu pas foto berlatar merah atau biru? Ganti latarnya dulu di <a href="https://rahmat24434.github.io/pasfotoku/" target="_blank" rel="noopener">PasFotoku</a>.</small></div></div></div>';
+      'Perlu pas foto berlatar merah atau biru? Ganti latarnya dulu di <a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku</a>.</small></div></div></div>';
   }
   function profilHTML() {
     return '<details class="sec" data-sec="profil"' + (open.profil ? ' open' : '') + '><summary><span class="sec-t">Data diri</span></summary><div class="sec-body">' +

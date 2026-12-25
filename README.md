@@ -2,7 +2,7 @@
 
 Pembuat CV ATS dan surat lamaran kerja gratis berbahasa Indonesia. Semua berjalan di browser: tanpa akun, tanpa server, dan isian tersimpan di perangkat pengguna (localStorage).
 
-**Situs:** https://rahmat24434.github.io/cvku/
+**Situs:** https://urusanku.id/cvku/
 
 ## Fitur
 
@@ -30,4 +30,4 @@ Pembuat CV ATS dan surat lamaran kerja gratis berbahasa Indonesia. Semua berjala
 - Caladea: Apache License 2.0
 - Plus Jakarta Sans (Tokotype): SIL Open Font License 1.1
 
-Dukung pengembangan lewat [Saweria](https://saweria.co/raditsalju). Situs saudara: [Alatku](https://rahmat24434.github.io/alatku/) dan [SiapCPNS](https://rahmat24434.github.io/siapcpns/).
+Dukung pengembangan lewat [Saweria](https://saweria.co/raditsalju). Situs saudara: [Alatku](https://urusanku.id/alatku/) dan [SiapCPNS](https://urusanku.id/siapcpns/).

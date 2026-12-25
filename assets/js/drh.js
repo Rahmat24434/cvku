@@ -300,7 +300,7 @@
       (f ? '<img src="' + esc(f.src) + '" alt="Pas foto yang dipilih">' : '<span class="foto-ph">' + IC.user + '</span>') +
       '<div><label class="btn btn-ghost btn-sm" for="drh-foto">' + (f ? 'Ganti foto' : 'Pilih foto') + '</label><input id="drh-foto" class="sr" type="file" accept="image/*" data-file="foto">' +
       (f ? ' <button type="button" class="btn btn-quiet btn-sm" data-act="foto-del">Hapus foto</button>' : '') +
-      '<small class="hint" style="display:block;margin-top:6px">Foto dipotong ke 3×4. Format DRH meminta latar merah; ganti latarnya di <a href="https://rahmat24434.github.io/pasfotoku/" target="_blank" rel="noopener">PasFotoku</a>. Tanpa foto, PDF menyediakan kotak kosong untuk ditempel.</small></div></div></div>';
+      '<small class="hint" style="display:block;margin-top:6px">Foto dipotong ke 3×4. Format DRH meminta latar merah; ganti latarnya di <a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku</a>. Tanpa foto, PDF menyediakan kotak kosong untuk ditempel.</small></div></div></div>';
   }
   function pribadiHTML() {
     var p = st.p, g = function (k) { return p[k] || ''; };
@@ -474,7 +474,7 @@
       var name = kosong ? 'Formulir_DRH_kosong.pdf' : C.namaFile('DRH', st.p.nama, 'pdf');
       C.download(blob, name);
       doneEl.innerHTML = '<div class="done-box"><p><b>' + esc(name) + '</b> sudah diunduh (' + C.kb(blob.size) + ', ' + res.pages.length + ' halaman).</p>' +
-        '<p>Perlu menggabungkan DRH dengan SK atau ijazah? Pakai <a href="' + C.ALATKU + 'gabung-pdf.html" target="_blank" rel="noopener">gabung PDF</a> di Alatku. Daftar berkas usul kepegawaian ada di <a href="https://rahmat24434.github.io/pangkatku/berkas-kepegawaian/" target="_blank" rel="noopener">Pangkatku</a>.</p>' +
+        '<p>Perlu menggabungkan DRH dengan SK atau ijazah? Pakai <a href="' + C.ALATKU + 'gabung-pdf.html" target="_blank" rel="noopener">gabung PDF</a> di Alatku. Daftar berkas usul kepegawaian ada di <a href="https://urusanku.id/pangkatku/berkas-kepegawaian/" target="_blank" rel="noopener">Pangkatku</a>.</p>' +
         '<p>CVku gratis untuk semua. Kalau membantu, <a href="' + C.SAWERIA + '" target="_blank" rel="noopener">dukung lewat Saweria</a>.</p></div>';
       C.toast(name + ' sudah diunduh.');
     } catch (err) {

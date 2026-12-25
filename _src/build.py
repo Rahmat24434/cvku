@@ -12,13 +12,13 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://rahmat24434.github.io/cvku/'
+SITE = 'https://urusanku.id/cvku/'
 NAME = 'CVku'
 UPDATED = '2026-12-12'
 BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
 SAWERIA = 'https://saweria.co/raditsalju'
-ALATKU = 'https://rahmat24434.github.io/alatku/'
-SIAPCPNS = 'https://rahmat24434.github.io/siapcpns/'
+ALATKU = 'https://urusanku.id/alatku/'
+SIAPCPNS = 'https://urusanku.id/siapcpns/'
 JS = ['metrics.js', 'engine.js', 'contoh.js', 'core.js', 'editor-cv.js', 'editor-surat.js', 'beranda.js', 'drh.js']
 
 
@@ -147,7 +147,7 @@ def layout(p, body, v):
 <footer class="site-footer"><div class="wrap">
 <div><a class="brand" href="{B}">{BRAND}{NAME}</a><p class="foot-note">Pembuat CV ATS dan surat lamaran kerja gratis. Semua berjalan di browser, tanpa daftar akun, dan isinya tidak dikirim ke server mana pun.</p></div>
 <div><h2>Buat</h2><ul><li><a href="{B}buat-cv/">Buat CV</a></li><li><a href="{B}surat-lamaran/">Surat lamaran kerja</a></li><li><a href="{B}daftar-riwayat-hidup-pns/">Daftar riwayat hidup PNS</a></li><li><a href="{B}panduan/contoh-email-lamaran-kerja/">Email lamaran kerja</a></li><li><a href="{B}panduan/">Semua panduan</a></li></ul></div>
-<div><h2>Lainnya</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan pas foto</a></li><li><a href="{SIAPCPNS}" target="_blank" rel="noopener">SiapCPNS: latihan CPNS</a></li><li><a href="https://rahmat24434.github.io/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://rahmat24434.github.io/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://rahmat24434.github.io/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://rahmat24434.github.io/suratku/" target="_blank" rel="noopener">Suratku: surat resign dan pernyataan</a></li><li><a href="https://rahmat24434.github.io/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang dan privasi</a></li></ul></div>
+<div><h2>Lainnya</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan pas foto</a></li><li><a href="{SIAPCPNS}" target="_blank" rel="noopener">SiapCPNS: latihan CPNS</a></li><li><a href="https://urusanku.id/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://urusanku.id/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://urusanku.id/suratku/" target="_blank" rel="noopener">Suratku: surat resign dan pernyataan</a></li><li><a href="https://urusanku.id/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang dan privasi</a></li></ul></div>
 </div></footer>
 {scripts}
 </body>
