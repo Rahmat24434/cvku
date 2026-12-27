@@ -282,6 +282,7 @@
       var res = E.layoutCV(st), blob = await C.makePDF(res), name = C.namaFile('CV', st.profil.nama, 'pdf');
       C.download(blob, name);
       doneEl.innerHTML = '<div class="done-box"><p><b>' + esc(name) + '</b> sudah diunduh (' + C.kb(blob.size) + ', ' + res.pages.length + ' halaman).</p>' +
+        '<p>Sudah cocok dengan lowongannya? <a href="' + C.BASE + 'cek-cv-ats/?dari=cvku">Cek CV ATS</a> membandingkan CV ini dengan iklan yang kamu incar.</p>' +
         '<p>Perlu menggabungkan CV dengan ijazah atau memperkecil file? Pakai <a href="' + C.ALATKU + 'gabung-pdf.html" target="_blank" rel="noopener">gabung PDF</a> atau <a href="' + C.ALATKU + 'kompres-pdf.html" target="_blank" rel="noopener">kompres PDF</a> di Alatku.</p>' +
         '<p>CVku gratis untuk semua. Kalau membantu, <a href="' + C.SAWERIA + '" target="_blank" rel="noopener">dukung lewat Saweria</a>.</p></div>';
       C.toast(name + ' sudah diunduh.');
